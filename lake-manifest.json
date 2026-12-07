@@ -15,7 +15,7 @@
    "type": "git",
    "subDir": null,
    "scope": "",
-   "rev": "cad2830494d0377b9a42bc7db6d2e246082b33e4",
+   "rev": "2bf4b6f0a69fe00119d3198617d975b47217abda",
    "name": "ParseIt",
    "manifestFile": "lake-manifest.json",
    "inputRev": "v4.36.0",
